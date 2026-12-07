@@ -7,6 +7,10 @@ last_edited: 2026-12-07
 All notable changes to kata, grouped by release. Versioned releases start with
 0.5.0; earlier entries are a retroactive project history grouped by ISO week.
 
+## Unreleased
+
+- Make issue discovery and mutation tools available at startup in `kata mcp serve`.
+
 ## 0.25.0
 <small>2026-12-07</small>
 
